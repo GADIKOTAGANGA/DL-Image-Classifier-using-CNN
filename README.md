@@ -183,6 +183,9 @@ predict_image(test_data, model, 47)
 
 <img width="846" height="385" alt="Screenshot 2026-10-27 191727" src="https://github.com/user-attachments/assets/3a614f79-efdb-4068-977c-68569584a65b" />
 
+Result
+
+Thus the CNN model was trained and tested successfully on the MNIST dataset
 
 ### New Sample Data Prediction
 
